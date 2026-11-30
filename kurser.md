@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: portfolio
 title: Kursöverblick
 ---
 
@@ -17,6 +17,7 @@ I projektet Nordkap Konsult AB satte jag upp en IT-miljö med Windows Server,
 Active Directory, DNS och en webbserver på Ubuntu. Jag testade behörigheterna
 från Ubuntu: ekonomikontot kunde öppna den delade mappen på Windows,
 medan konsultkontot nekades åtkomst.
+[Läs om kursen och utforska mina kursmoment →](operativsystem.html)
 
 ## 02 / Python
 **20 YH-poäng · Avslutad**
