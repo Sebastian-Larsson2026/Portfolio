@@ -1,26 +1,85 @@
 ---
 layout: default
+title: Sebastian Larsson
 ---
 
-## $ whoami
+<style>
+  body {
+    margin: 0;
+    background: #0b1120;
+    color: #e8efff;
+    font: 17px/1.65 system-ui, sans-serif;
+  }
+  body > header { display: none; }
+  .container { width: min(90%, 980px); max-width: 980px; margin: auto; }
+  #main_content { margin: 0; padding: 0; }
+  .portfolio, .portfolio * { box-sizing: border-box; }
+  .portfolio { padding-bottom: 3rem; }
+  .portfolio a { color: #9abcff; text-shadow: none; }
+  .portfolio nav {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem; flex-wrap: wrap; padding: 1rem 0;
+    border-bottom: 1px solid #2a3852;
+  }
+  .portfolio nav a { font-size: 1rem; }
+  .portfolio .prompt, .portfolio .label {
+    color: #90b5ff; font: 1rem/1.5 monospace;
+  }
+  .portfolio .hero {
+    padding: clamp(3rem, 9vw, 6.5rem) 0;
+    background-image: linear-gradient(#748eb312 1px, transparent 1px),
+                      linear-gradient(90deg, #748eb312 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .portfolio h1, .portfolio h2 {
+    color: #edf3ff; font-family: system-ui, sans-serif;
+    text-shadow: none; letter-spacing: -.035em;
+  }
+  .portfolio h1 {
+    font-size: clamp(2.8rem, 8vw, 5.5rem);
+    line-height: 1.05; margin: .35em 0;
+  }
+  .portfolio h2 { font-size: 1.5rem; margin: .4rem 0; }
+  .portfolio p { max-width: 58ch; }
+  .portfolio .button {
+    display: inline-block; background: #a6c3ff; color: #101a30;
+    border-radius: 8px; padding: .65rem 1.1rem;
+    font-weight: 650; text-decoration: none; margin-top: .5rem;
+  }
+  .portfolio .card {
+    border-left: 3px solid #709fff; padding: .5rem 1.3rem;
+    margin-top: 2rem; background: #121d32;
+  }
+  .portfolio a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .portfolio .prompt {
+      display: inline-block; white-space: nowrap; overflow: hidden;
+      width: 8ch; border-right: 2px solid;
+      animation: typing .8s steps(8) both;
+    }
+    @keyframes typing { from { width: 0; } to { width: 8ch; } }
+  }
+</style>
 
-Jag heter Sebastian Larsson och studerar till IT-säkerhetsspecialist på IT-Högskolan i Stockholm. Jag är särskilt intresserad av nätverk och molnsäkerhet. Här samlar jag praktiska exempel från min utbildning.
+<div class="portfolio">
+  <nav aria-label="Huvudmeny">
+    <span class="label">~/sebastian</span>
+    <a href="kurser.html">Kursöverblick</a>
+  </nav>
 
-## $ ls kurser/
+  <section class="hero">
+    <span class="prompt">$ whoami</span>
+    <h1>Sebastian Larsson</h1>
+    <p>Jag studerar till IT-säkerhetsspecialist på IT-Högskolan i Stockholm.
+    Här samlar jag mina labbar inom Windows, Linux, Python och nätverk.
+    Jag söker en LIA-plats där jag får arbeta med infrastruktur och säkerhet.</p>
+    <a class="button" href="kurser.html">Utforska mina kurser</a>
+  </section>
 
-### 01 / Operativsystem – Linux och Windows
-**35 YH-poäng · Avslutad**
-
-I projektet Nordkap Konsult AB satte jag upp en IT-miljö för ett fiktivt företag. Jag skapade användare och grupper i Active Directory på Windows Server och satte upp en webbserver med Apache på Ubuntu.
-
-Jag testade behörigheterna genom att ansluta från Ubuntu till en delad mapp på Windows. Ett konto på ekonomiavdelningen fick öppna mappen, medan ett konsultkonto nekades åtkomst.
-
-### 02 / Python
-**20 YH-poäng · Avslutad**
-
-I kursprojektet RANSOM använde jag Python för att utreda en fiktiv datorstöld. Jag läste passageloggar, jämförde GPS-positioner och använde en CSV-fil för att hitta vilket rum datorn tillhörde. Sedan jämförde jag passageloggen med användarnas behörigheter för att se vem som hade tillgång till rummet.
-
-### 03 / Nätverk
-**25 YH-poäng · Pågående**
-
-Just nu läser jag nätverk. Här kommer jag att dokumentera mina labbar, hur jag testar anslutningar och vad jag lär mig av felsökningen.
+  <section class="card">
+    <span class="label">Pågår nu / Nätverk</span>
+    <h2>Hur hittar ett paket rätt väg?</h2>
+    <p>Just nu lär jag mig läsa routingtabeller och förstå hur routrar
+    väljer nästa steg på vägen till ett annat nätverk.</p>
+  </section>
+</div>
