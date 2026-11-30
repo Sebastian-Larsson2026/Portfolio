@@ -13,7 +13,7 @@ Jag heter Sebastian Larsson och studerar till IT-säkerhetsspecialist på IT-Hö
 
 I projektet Nordkap Konsult AB satte jag upp en IT-miljö för ett fiktivt företag. Jag skapade användare och grupper i Active Directory på Windows Server och satte upp en webbserver med Apache på Ubuntu.
 
-För att testa behörigheterna anslöt jag från Ubuntu till en delad mapp på Windows. Ett ekonom账户 fick öppna mappen, medan ett konsultkonto nekades åtkomst.
+Jag testade behörigheterna genom att ansluta från Ubuntu till en delad mapp på Windows. Ett konto på ekonomiavdelningen fick öppna mappen, medan ett konsultkonto nekades åtkomst.
 
 ### 02 / Python
 **20 YH-poäng · Avslutad**
