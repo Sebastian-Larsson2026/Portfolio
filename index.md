@@ -58,8 +58,14 @@ title: Sebastian Larsson
       animation: typing .8s steps(8) both;
     }
     @keyframes typing { from { width: 0; } to { width: 8ch; } }
-  } @media (prefers-reduced-motion: no-preference) {
+  }
+  @media (prefers-reduced-motion: no-preference) {
   .portfolio .hero .prompt {
+    display: inline-block;
+    box-sizing: content-box;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 2px solid currentColor;
     animation: skriv-kommando 10s steps(8, end) infinite;
   }
 
@@ -73,18 +79,9 @@ title: Sebastian Larsson
   }
 
   @keyframes visa-namn {
-    0%, 8% {
-      opacity: 0;
-      transform: translateX(-14px);
-    }
-    16%, 96% {
-      opacity: 1;
-      transform: translateX(0);
-    }
-    100% {
-      opacity: 0;
-      transform: translateX(0);
-    }
+    0%, 8%   { opacity: 0; transform: translateX(-14px); }
+    16%, 96% { opacity: 1; transform: translateX(0); }
+    100%     { opacity: 0; transform: translateX(0); }
   }
 }
 </style>
