@@ -7,7 +7,12 @@ title: Intyg & certifikat
 
 # Intyg & certifikat
 
-Här kommer jag att samla mina kursintyg och certifikat inom nätverk,
-infrastruktur och molnsäkerhet.
+## Introduction to Cybersecurity
 
-Under tiden kan du [utforska mina kursprojekt →](kurser.html).
+**Cisco Networking Academy · 1 december 2026**
+
+Jag lärde mig att känna igen vanliga digitala hot och hur organisationer kan skydda känslig information.
+
+[Visa mitt kursintyg (PDF) ↗](cisco-cybersecurity.pdf)
+
+[Utforska mina kursprojekt →](kurser.html)
