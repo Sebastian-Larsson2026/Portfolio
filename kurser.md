@@ -32,8 +32,3 @@ till rummet där datorn stod.
 **25 YH-poäng · Pågående**
 
 Just nu lär jag mig hur trafik hittar från min dator till ett annat nätverk. I routingdelen går vi igenom hur routrar väljer väg med hjälp av routingtabeller, hur NAT översätter IP-adresser och hur routrar delar information om vägar med OSPF och BGP
-<h2 id="kursintyg">Kursintyg och digitala kompetensmärken</h2>
-
-<p>Jag vill fördjupa mig inom nätverk, infrastruktur och molnsäkerhet.
-Här publicerar jag mina kursintyg och digitala kompetensmärken
-allteftersom jag slutför kurser utanför utbildningen.</p>
