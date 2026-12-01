@@ -26,6 +26,7 @@ I projektet RANSOM använde jag Python för att utreda en fiktiv datorstöld.
 Jag filtrerade passageloggar, jämförde GPS-positioner och kopplade ihop
 rumsdata med användarnas behörigheter för att se vem som hade tillgång
 till rummet där datorn stod.
+[Läs om RANSOM: Vem hade tillgång till rummet? →](ransom.html)
 
 ## 03 / Nätverk
 **25 YH-poäng · Pågående**
