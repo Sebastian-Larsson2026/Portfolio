@@ -1,0 +1,60 @@
+---
+layout: portfolio
+title: Nätverk
+etikett: Kurs 03 / 25 YH-poäng / Pågående
+---
+
+# Nätverk
+
+Under nätverkskursen arbetar jag med hur nätverk är uppbyggda,
+hur information transporteras mellan olika system och hur
+kommunikationen kan skyddas.
+
+Utöver kursens ordinarie laborationer utvecklar jag min egen
+virtuella IT-miljö för att fördjupa mina kunskaper inom
+nätverk, infrastruktur och IT-säkerhet.
+
+---
+
+<div class="etikett" style="color: #89dfbf;">
+Hemmalabb · Eget initiativ
+</div>
+
+## Nordkap 2.0 – Nätverkssäkerhet och krypterad kommunikation
+
+Under nätverkskursen blev jag nyfiken på hur enkelt det
+egentligen är att läsa information som skickas över ett
+nätverk. Jag valde därför att på fritiden bygga vidare på
+[Nordkap](nordkap.html), min tidigare IT-miljö från kursen
+Operativsystem – Linux och Windows.
+
+Jag skapade en egen webbsida och skickade information mellan
+en Windows-klient och en Linux-server. Med hjälp av Wireshark
+kunde jag se hur meddelandet överfördes i klartext. Därefter
+implementerade jag HTTPS, konfigurerade brandväggen och
+undersökte hur TLS 1.3 skyddar informationen under överföringen.
+
+Genom att jämföra trafiken före och efter förändringen fick
+jag praktisk erfarenhet av hur man identifierar risker, inför
+säkerhetsåtgärder och verifierar att de fungerar.
+
+**Tekniker och verktyg**
+
+`Wireshark` `TLS 1.3` `OpenSSL` `Apache` `Ubuntu` `UFW`
+
+[Se hur jag genomförde labben och analyserade resultatet →](nordkap-2.html)
+
+---
+
+<div class="etikett" style="color: #a9ddfa;">
+Kurslabb · IT-Högskolan
+</div>
+
+## Kommande laborationer
+
+Kursens praktiska laborationer dokumenteras här i takt med
+att de genomförs.
+
+---
+
+[← Tillbaka till kursöverblicken](kurser.html)
