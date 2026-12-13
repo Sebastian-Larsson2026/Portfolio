@@ -31,6 +31,8 @@ till rummet där datorn stod.
 ## 03 / Nätverk
 **25 YH-poäng · Pågående**
 
-Just nu lär jag mig hur trafik hittar från min dator till ett annat nätverk. I routingdelen går vi igenom hur routrar väljer väg med hjälp av routingtabeller, hur NAT översätter IP-adresser och hur routrar delar information om vägar med OSPF och BGP.
+Under kursen arbetar jag med nätverksinfrastruktur, IP-adressering, routing och hur information transporteras mellan olika nätverk. Jag fördjupar mig även i tekniker som NAT, OSPF och BGP.
+
+På eget initiativ bygger jag vidare på min virtuella IT-miljö för att undersöka hur nätverkstrafik kan analyseras, skyddas och kontrolleras genom kryptering och brandväggsregler.
 
 [Utforska nätverkskursen och mitt hemmalabb Nordkap 2.0 →](natverk.html)
