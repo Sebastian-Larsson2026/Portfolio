@@ -47,4 +47,13 @@ lista innehållet: ekonomikontot fick en kataloglista, medan konsultkontot
 fick `NT_STATUS_ACCESS_DENIED`. Att bara kontrollera att anslutningen
 lyckades hade alltså inte räckt.
 
+---
+
+## Nästa del av Nordkap
+
+Här testade jag vem som fick läsa en mapp. I mitt hemmalabb undersökte
+jag i stället vem som kunde läsa ett meddelande på väg till webbservern.
+
+[Fortsätt till Nordkap 2.0 – nätverkssäkerhet och krypterad kommunikation →](nordkap-2.html)
+
 [← Till kursen Operativsystem](operativsystem.html)

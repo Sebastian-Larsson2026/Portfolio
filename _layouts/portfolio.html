@@ -15,6 +15,8 @@
       display: flex; justify-content: space-between; align-items: center;
       gap: 1rem; padding: 1.2rem 0; border-bottom: 1px solid #536576;
     }
+    .hem { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 1.15rem; color:#d5efff; background:#142c40; border:1px solid #78abca; border-radius:8px; font-weight:bold; }
+    .hem:hover, .hem:focus-visible { background:#234963; }
     nav a { text-decoration: none; }
     a { color: #a9ddfa; text-underline-offset: .25em; }
     a:hover { color: white; }
@@ -36,6 +38,10 @@
     }
     figcaption strong { display: block; font-size: 1.4rem; }
     figure img { display: block; width: 100%; border: 1px solid #536576; }
+    .hemmalabb { color: #89dfbf; }
+    .labb h2 { margin-top: .35em; }
+    .labb, figure { overflow-wrap: anywhere; }
+    figure a { min-width: 0; }
     @media (max-width: 680px) {
       figure { grid-template-columns: 1fr; gap: .6rem; }
     }
@@ -43,7 +49,7 @@
 </head>
 <body>
   <nav aria-label="Huvudmeny">
-    <a class="signatur" href="./">SL / Portfolio</a>
+    <a class="hem" href="./">Hem</a>
     <a href="kurser.html">Mina kurser →</a>
   </nav>
   <main>

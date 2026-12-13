@@ -27,4 +27,11 @@ mappens innehåll? Jag testade med ett ekonomikonto och ett konsultkonto.
 
 ---
 
+## Fortsättning på eget initiativ
+
+På fritiden byggde jag vidare på webbservern från Nordkap. Nu ville jag veta
+vad någon som följer nätverkstrafiken kan läsa.
+
+[Se hemmalabbet Nordkap 2.0 – från HTTP till HTTPS →](nordkap-2.html)
+
 [← Alla kurser](kurser.html)

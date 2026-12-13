@@ -3,7 +3,7 @@ layout: portfolio
 title: Intyg & certifikat
 ---
 
-[← Till startsidan](./)
+
 
 # Intyg & certifikat
 

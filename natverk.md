@@ -47,7 +47,7 @@ säkerhetsåtgärder och verifierar att de fungerar.
 ---
 
 <div class="etikett" style="color: #a9ddfa;">
-Kurslabb · IT-Högskolan
+Kurslabb
 </div>
 
 ## Kommande laborationer
