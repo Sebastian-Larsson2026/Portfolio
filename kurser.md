@@ -28,7 +28,7 @@ rumsdata med användarnas behörigheter för att se vem som hade tillgång
 till rummet där datorn stod.
 [Läs om RANSOM: Vem hade tillgång till rummet? →](ransom.html)
 
-## 03 / [Nätverk](natverk.html)
+## 03 / Nätverk
 **25 YH-poäng · Pågående**
 
 Just nu lär jag mig hur trafik hittar från min dator till ett annat nätverk. I routingdelen går vi igenom hur routrar väljer väg med hjälp av routingtabeller, hur NAT översätter IP-adresser och hur routrar delar information om vägar med OSPF och BGP.
