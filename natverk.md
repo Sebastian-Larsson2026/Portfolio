@@ -50,10 +50,9 @@ säkerhetsåtgärder och verifierar att de fungerar.
 Kurslabb
 </div>
 
-## Kommande laborationer
+## GrandLab – två Linuxnät med BGP och brandvägg
 
-Kursens praktiska laborationer dokumenteras här i takt med
-att de genomförs.
+[Se hur jag byggde nätverken och testade brandväggen →](grandlab.html)
 
 ---
 
