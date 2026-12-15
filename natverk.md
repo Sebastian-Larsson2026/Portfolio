@@ -47,10 +47,14 @@ säkerhetsåtgärder och verifierar att de fungerar.
 ---
 
 <div class="etikett" style="color: #a9ddfa;">
-Kurslabb
+Kursslabb - Nätverk
 </div>
 
 ## GrandLab – två Linuxnät med BGP och brandvägg
+
+Jag byggde två Linuxnät i VMware och kopplade ihop dem med två routrar. Klienterna fick sina IP-adresser automatiskt, och routrarna använde BGP för att utbyta vägar till varandras nät.
+
+För att testa brandväggen anslöt jag med SSH mellan näten och kontrollerade att ett försök på port 8080 blockerades. Efter en omstart av den ena routern kunde klienterna nå varandra igen utan att jag behövde ändra något.
 
 [Se hur jag byggde nätverken och testade brandväggen →](grandlab.html)
 
