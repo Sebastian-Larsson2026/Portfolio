@@ -20,12 +20,12 @@ Jag anslöt från VM1 till VM3 via SSH. Kommandot `hostname` gav svaret `sebbevm
 
 ### Blockerad trafik
 
-Från samma klient försökte jag sedan nå VM3 på port 8080. Anslutningen fick inget svar, och på routern såg jag att räknaren för blockerade paket hade ökat från noll till tre.
+Jag testade brandväggen från båda klientnäten. Ping fungerade åt båda hållen, medan anslutningsförsök till TCP-port 8080 stoppades. På respektive router kunde jag se hur räknaren för blockerade paket ökade under testet.
 
-![Blockerad trafik i GrandLab](grandlab-bilder/trafiktest.png)
+![VM4:s brandvägg visar åtta tillåtna ICMP-paket och tre blockerade paket](grandlab-bilder/vm4-brandvagg.webp)
 
 ### Efter omstart
 
-Jag startade om routern VM2 för att kontrollera att inställningarna höll. Brandväggsreglerna laddades automatiskt och BGP-anslutningen till VM4 kom tillbaka. När jag pingade från VM1 till VM3 fick jag svar på alla fyra paketen.
+Jag startade om en router i taget. I båda fallen återupprättades BGP-anslutningen automatiskt och klienterna kunde nå varandra igen. Efter omstarten av VM4 kontrollerade jag också att VM3 fortfarande kunde nå internet och slå upp domännamn.
 
-![Efter omstart i GrandLab](grandlab-bilder/bgp.png)
+![VM4 efter omstart: brandväggstabellerna är laddade och BGP visar ett mottaget och ett annonserat nät](grandlab-bilder/vm4-efter-omstart.webp)
