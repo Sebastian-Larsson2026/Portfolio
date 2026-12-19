@@ -29,10 +29,14 @@ till rummet där datorn stod.
 [Läs om RANSOM: Vem hade tillgång till rummet? →](ransom.html)
 
 ## 03 / Nätverk
-**25 YH-poäng · Pågående**
+**25 YH-poäng · Avslutad**
 
-Under kursen arbetar jag med nätverksinfrastruktur, IP-adressering, routing och hur information transporteras mellan olika nätverk. Jag fördjupar mig även i tekniker som NAT, OSPF och BGP.
+I GrandLab byggde jag två Linuxnät och lät routrarna utbyta rutter via BGP. Jag testade vilken trafik brandväggarna släppte igenom och kontrollerade att näten fick kontakt igen efter omstart.
 
-På eget initiativ bygger jag vidare på min virtuella IT-miljö för att undersöka hur nätverkstrafik kan analyseras, skyddas och kontrolleras genom kryptering och brandväggsregler.
+[Utforska GrandLab och mitt hemmalabb Nordkap 2.0 →](natverk.html)
 
-[Utforska nätverkskursen och mitt hemmalabb Nordkap 2.0 →](natverk.html)
+## 04 / Virtualisering och cloud
+{: #virtualisering-och-cloud }
+**45 YH-poäng · Pågående**
+
+Min nästa fördjupning är hur virtuella maskiner och nätverk används i molnmiljöer.

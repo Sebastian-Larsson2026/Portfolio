@@ -1,12 +1,12 @@
 ---
 layout: portfolio
 title: Nätverk
-etikett: Kurs 03 / 25 YH-poäng / Pågående
+etikett: Kurs 03 / 25 YH-poäng / Avslutad
 ---
 
 # Nätverk
 
-Under nätverkskursen arbetar jag med hur nätverk är uppbyggda,
+Under nätverkskursen arbetade jag med hur nätverk är uppbyggda,
 hur information transporteras mellan olika system och hur
 kommunikationen kan skyddas.
 
